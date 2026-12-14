@@ -38,7 +38,7 @@
 | `tests/unit` · `tests/component` · `tests/e2e` | 테스트 3분류                                                                                                                                       |
 | `tests/contract-cases.md`                      | 두 프론트 스켈레톤 공통 계약 테스트 케이스 목록                                                                                                    |
 | `lefthook.yml` · `scripts/install-hooks.mjs`   | 커밋 전 훅(스테이징한 파일 lint·format). `pnpm install` 의 `prepare` 가 git 저장소에서만 설치한다                                                  |
-| `.github/workflows/ci.yml`                     | GitHub Actions 검증·빌드·실제 API E2E                                                                                                              |
+| `.github/workflows/ci.yml`                     | GitHub Actions 검증·빌드·실제 API E2E (전체 SHA 고정)                                                                                              |
 
 - `src/lib` 밖(라우트·컴포넌트)에서 lib 모듈은 `#lib/...` 서브패스로, `src/lib` 안에서는 상대 경로로 import 한다. 둘 다 확장자까지 쓴다(`#lib/config/app-config.ts`).
 - Kit 설정은 `vite.config.ts` 의 `sveltekit({...})` 안에 둔다. `svelte.config.js` 는 두지 않는다.
