@@ -1,0 +1,5 @@
+engineStrict: true
+allowBuilds:
+  esbuild: true
+  # lefthook 의 postinstall 대신 prepare 스크립트(scripts/install-hooks.mjs)가 훅을 설치한다.
+  lefthook: false
